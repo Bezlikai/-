@@ -1,0 +1,4 @@
+Z:/build_z/CMakeFiles/svg_core.dir
+Z:/build_z/CMakeFiles/AzipodGuard.dir
+Z:/build_z/CMakeFiles/edit_cache.dir
+Z:/build_z/CMakeFiles/rebuild_cache.dir

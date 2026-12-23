@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\AzipodGuard.dir/objects.a
+C:\Users\emelj\AppData\Local\Microsoft\WinGet\Packages\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\mingw64\bin\ar.exe qc CMakeFiles\AzipodGuard.dir/objects.a @CMakeFiles\AzipodGuard.dir\objects1.rsp
+C:\Users\emelj\AppData\Local\Microsoft\WinGet\Packages\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\mingw64\bin\c++.exe -O3 -DNDEBUG -mwindows -municode -mwindows -static -static-libgcc -static-libstdc++ -Wl,--whole-archive CMakeFiles\AzipodGuard.dir/objects.a -Wl,--no-whole-archive -o AzipodGuard.exe -Wl,--out-implib,libAzipodGuard.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\AzipodGuard.dir\linkLibs.rsp
